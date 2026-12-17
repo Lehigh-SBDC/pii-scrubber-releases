@@ -1,4 +1,4 @@
-# PII Scrubber: downloads
+# PII Scrubber
 
 Download the latest build from the [Releases](../../releases/latest) page.
 
@@ -13,4 +13,7 @@ This repository holds release downloads only.
 
 
 https://github.com/user-attachments/assets/14a119fc-601a-48b0-b214-d31b0a60d1d7
+
+
+Thank you to the Alaska SBDC for the original code for this project!
 
