@@ -1,0 +1,12 @@
+# PII Scrubber: downloads
+
+Download the latest build from the [Releases](../../releases/latest) page.
+
+- **Windows:** `PIIScrubber.exe`
+- **Mac:** `PIIScrubber-mac-apple-silicon.zip` (M1 and later) or `PIIScrubber-mac-intel.zip`
+
+PII Scrubber redacts personally identifiable information from documents and session-note exports
+before they are shared. It runs entirely on your computer; documents are never uploaded.
+Inside the app, **Check for updates** looks at this page for a newer version.
+
+This repository holds release downloads only.
