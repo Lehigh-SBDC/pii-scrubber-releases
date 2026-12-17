@@ -1,6 +1,6 @@
 # PII Scrubber
 
-Download the latest build from the [Releases](../../releases/latest) page.
+Download the latest build from the [Releases](https://github.com/Lehigh-SBDC/pii-scrubber-releases/releases/latest) page.
 
 - **Windows:** `PIIScrubber.exe`
 - **Mac:** `PIIScrubber-mac-apple-silicon.zip` (M1 and later) or `PIIScrubber-mac-intel.zip`
@@ -11,11 +11,8 @@ Inside the app, **Check for updates** looks at this page for a newer version.
 
 ## Guides
 
-- [Quick Start](docs/PII_Scrubber_Quick_Start.html): one page with the basic steps
-- [User Guide](docs/PII_Scrubber_User_Guide.html): full instructions, limits and a checklist before you share
-
-GitHub shows these pages as code. To read one, open its link, press the download button (**Download raw file**),
-then open the downloaded file in your browser.
+- [Quick Start](https://lehigh-sbdc.github.io/pii-scrubber-releases/docs/PII_Scrubber_Quick_Start.html): one page with the basic steps
+- [User Guide](https://lehigh-sbdc.github.io/pii-scrubber-releases/docs/PII_Scrubber_User_Guide.html): full instructions, limits and a checklist before you share
 
 This repository holds release downloads and guides only.
 
