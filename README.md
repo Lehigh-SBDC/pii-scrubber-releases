@@ -10,3 +10,7 @@ before they are shared. It runs entirely on your computer; documents are never u
 Inside the app, **Check for updates** looks at this page for a newer version.
 
 This repository holds release downloads only.
+
+
+https://github.com/user-attachments/assets/14a119fc-601a-48b0-b214-d31b0a60d1d7
+
